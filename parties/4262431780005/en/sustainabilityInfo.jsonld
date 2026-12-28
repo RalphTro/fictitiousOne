@@ -7,15 +7,24 @@
         "gs1:referencedFileType": {
             "@type": "@vocab"
         },
+        "gs1:referencedFileURL": {
+            "@type": "xsd:anyURI"
+        },
+        "gs1:organizationName": {
+            "@container": "@language"
+        },
         "dcat": "http://www.w3.org/ns/dcat#",
         "schema": "https://schema.org/",
         "schema:dateCreated": {
-            "@type": "xsd:date"
+            "@type": "xsd:dateTime"
         },
         "schema:dateModified": {
-            "@type": "xsd:date"
+            "@type": "xsd:dateTime"
         },
         "schema:about": {
+            "@type": "@id"
+        },
+        "schema:creator": {
             "@type": "@id"
         },
         "dct": "http://purl.org/dc/terms/",
@@ -24,6 +33,12 @@
         },
         "dct:description": {
             "@container": "@language"
+        },
+        "dct:publisher": {
+            "@type": "@id"
+        },
+        "dct:license": {
+            "@type": "@id"
         },
         "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
         "rdfs:comment": {
@@ -49,24 +64,24 @@
             ],
             "schema:about": "https://id.gs1.org/417/4262431780005",
             "schema:version": "0.1.1",
-            "schema:dateCreated": "2026-12-28",
-            "schema:dateModified": "2026-12-28",
-            "schema:creator": {
-                "@id": "https://id.gs1.org/417/4262431780005"
-            },
+            "schema:dateCreated": "2026-12-28T14:30:00+01:00",
+            "schema:dateModified": "2026-12-28T14:30:00+01:00",
+            "schema:creator": "https://id.gs1.org/417/4262431780005",
+            "dct:publisher": "https://id.gs1.org/417/4262431780005",
             "dct:title": {
                 "en": "Sustainability data for GLN 4262431780005"
             },
             "dct:description": {
                 "en": "Sample sustainability data, related to an organisation. Dates of creation and modification refer to this JSON-LD dataset."
             },
+            "dct:license": "https://creativecommons.org/licenses/by/4.0/",
             "rdfs:comment": {
                 "en": "Note: This dataset is fictitious and is intended for illustration purposes only."
             }
         },
         {
             "@id": "https://id.gs1.org/417/4262431780005",
-            "@type": "Organization",
+            "@type": "gs1:Organization",
             "gs1:partyGLN": "4262431780005",
             "gs1:organizationName": {
                 "en": "TEST GmbH"
