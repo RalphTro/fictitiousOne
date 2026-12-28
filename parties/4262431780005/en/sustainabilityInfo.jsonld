@@ -1,39 +1,97 @@
 {
     "@context": {
+        "@version": 1.1,
+        "@protected": true,
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
         "gs1": "https://ref.gs1.org/voc/",
-        "gs1de": "https://PLACEHOLDER.example.com/voc/",
-        "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
-    },
-    "@id": "https://id.gs1.org/417/4262431780005",
-    "gs1:organizationName": [{
-        "@value": "TEST GmbH",
-        "@language": "en"
-    }],
-    "gs1:partyGLN": "4262431780005",
-    "gs1de:codeOfConduct": {
-        "gs1:referencedFileURL": "https://example.com/codeOfConduct-supplier/v1.pdf",
-        "gs1:referencedFileType": "gs1de:ReferencedFileTypeCode-CODE_OF_CONDUCT_SUPPLIER"
-    },
-    "gs1de:greenhouseGasEmissionInfo": {
-        "gs1de:greenhouseGasEmissionInfoIsExternallyValidated": "gs1:NonbinaryLogicCode-TRUE",
-        "gs1de:greenhouseGasEmissionReductionTarget": [{
-            "gs1de:greenhouseGasEmissionScope": "gs1de:GreenhouseGasEmissionScopeType-GREENHOUSEGAS_PROTOCOL_SCOPE_1",
-            "gs1de:greenhouseGasEmissionBaseLine": {
-                "gs1de:greenhouseGasEmissionYear": "2025",
-                "gs1de:greenhouseGasEmissionQuantityTCO2e": 20.5
-            },
-            "gs1de:greenhouseGasEmissionTarget": {
-                "gs1de:greenhouseGasEmissionYear": "2030",
-                "gs1de:greenhouseGasEmissionQuantityTCO2e": 14.2
-            }
-        }],
-        "gs1de:greenhouseGasEmissionReductionTargetVerification": {
-            "gs1:referencedFileURL": "https://sciencebasedtargets.org/target-dashboard",
-            "gs1:referencedFileType": "gs1de:ReferencedFileTypeCode-GREENHOUSE_GAS_EMISSION_REDUCTION_TARGET_PROOF"
+        "gs1:referencedFileType": {
+            "@type": "@vocab"
+        },
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "schema": "https://schema.org/",
+        "schema:dateCreated": {
+            "@type": "xsd:date"
+        },
+        "schema:dateModified": {
+            "@type": "xsd:date"
+        },
+        "schema:about": {
+            "@type": "@id"
+        },
+        "dct": "http://purl.org/dc/terms/",
+        "dct:title": {
+            "@container": "@language"
+        },
+        "dct:description": {
+            "@container": "@language"
+        },
+        "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+        "rdfs:comment": {
+            "@container": "@language"
+        },
+        "gs1de": "https://voc.gs1.de/",
+        "gs1de:greenhouseGasEmissionScope": {
+            "@type": "@vocab"
+        },
+        "gs1de:greenhouseGasEmissionInfoIsExternallyValidated": {
+            "@type": "@vocab"
+        },
+        "gs1de:greenhouseGasEmissionYear": {
+            "@type": "xsd:gYear"
         }
     },
-    "rdfs:comment": [{
-        "@value": "Note: This dataset is fictitious and is intended for illustration purposes only.",
-        "@language": "en"
-    }]
+    "@graph": [
+        {
+            "@id": "https://ralphTro.github.io/fictitiousOne/parties/4262431780005/en/sustainabilityInfo.jsonld",
+            "@type": [
+                "dcat:Dataset",
+                "schema:Dataset"
+            ],
+            "schema:about": "https://id.gs1.org/417/4262431780005",
+            "schema:version": "0.1.1",
+            "schema:dateCreated": "2026-12-28",
+            "schema:dateModified": "2026-12-28",
+            "schema:creator": {
+                "@id": "https://id.gs1.org/417/4262431780005"
+            },
+            "dct:title": {
+                "en": "Sustainability data for GLN 4262431780005"
+            },
+            "dct:description": {
+                "en": "Sample sustainability data, related to an organisation. Dates of creation and modification refer to this JSON-LD dataset."
+            },
+            "rdfs:comment": {
+                "en": "Note: This dataset is fictitious and is intended for illustration purposes only."
+            }
+        },
+        {
+            "@id": "https://id.gs1.org/417/4262431780005",
+            "@type": "Organization",
+            "gs1:partyGLN": "4262431780005",
+            "gs1:organizationName": {
+                "en": "TEST GmbH"
+            },
+            "gs1de:greenhouseGasEmissionInfo": {
+                "@type": "gs1de:GreenhouseGasEmissionInformation",
+                "gs1de:greenhouseGasEmissionInfoIsExternallyValidated": "gs1:NonbinaryLogicCode-TRUE",
+                "gs1de:greenhouseGasEmissionReductionTarget": [
+                    {
+                        "gs1de:greenhouseGasEmissionScope": "gs1de:GreenhouseGasEmissionScopeType-SCOPE_1",
+                        "gs1de:greenhouseGasEmissionBaseLine": {
+                            "gs1de:greenhouseGasEmissionYear": "2025",
+                            "gs1de:greenhouseGasEmissionQuantityTCO2e": 20.5
+                        },
+                        "gs1de:greenhouseGasEmissionTarget": {
+                            "gs1de:greenhouseGasEmissionYear": "2030",
+                            "gs1de:greenhouseGasEmissionQuantityTCO2e": 14.2
+                        }
+                    }
+                ],
+                "gs1de:greenhouseGasEmissionReductionTargetVerification": {
+                    "gs1:referencedFileURL": "https://sciencebasedtargets.org/target-dashboard",
+                    "gs1:referencedFileType": "gs1de:ReferencedFileTypeCode-GREENHOUSE_GAS_EMISSION_REDUCTION_TARGET_PROOF"
+                }
+            }
+        }
+    ]
 }
